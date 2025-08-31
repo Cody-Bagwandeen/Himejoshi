@@ -1,0 +1,10 @@
+name: himejoshi
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+  - https://repo.anaconda.com/pkgs/msys2
+dependencies:
+  - pip
+  - pip:
+    - isbnlib
+prefix: C:\Users\codyb\anaconda3\envs\himejoshi
