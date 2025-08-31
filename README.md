@@ -1,0 +1,1 @@
+Simple project to scan barcodes, figure out what book it is, and determine if I already own it, or if I should also get previous volumes to complete a collection.
